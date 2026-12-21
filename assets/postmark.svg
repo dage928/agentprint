@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 257 149" fill="none">
+<defs><path id="round" d="M137 77a46 46 0 1 1 92 0"/><path id="wave" d="M2 71c30-17 46 14 77-1 23-12 34-9 52-2"/></defs>
+<g stroke="#b95738" stroke-width="2" stroke-linejoin="round"><circle cx="183" cy="75" r="69" stroke-width="3"/><circle cx="183" cy="75" r="62" stroke-width="1.4"/><use href="#wave" y="-10"/><use href="#wave"/><use href="#wave" y="10"/><use href="#wave" y="20"/>
+<path d="M145 92h76m-65 5h52M169 86V73h28v13m-23-13v12m18-12v12m-34-16q23-3 25-12 6 10 25 12l-9 4h-32zm7-14q15-2 18-11 4 9 18 11l-8 4h-19zM183 44V38M175 60v3m16-3v3m-49 22q16-17 26-4m30 1q10-16 23-8"/></g>
+<g fill="#b95738" font-family="Georgia,serif" text-anchor="middle" font-weight="bold"><text font-size="13.8" letter-spacing="2.3"><textPath href="#round" startOffset="50%">WEST LAKE</textPath></text><text x="184" y="117" letter-spacing="5" font-size="17" font-family="SimSun,serif">杭州</text><circle cx="133" cy="50" r="2.4"/><circle cx="233" cy="50" r="2.4"/></g></svg>

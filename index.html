@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AgentPrint 照片冲印助手 · 老照片修复、上色与冲印预览</title>
+  <meta name="description" content="用一张西湖合影体验老照片修复和上色前后的变化，试试 6 寸满版或留白冲印，查看寄往杭州的示例总价。">
+  <meta name="theme-color" content="#f8f7ef">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; font-src 'self'; media-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.7c0-1.3 1.3-2 2.4-1.35l12 7.3c1 .6 1 2.1 0 2.7l-12 7.3C7.3 21.3 6 20.6 6 19.3z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="print" viewBox="0 0 24 24"><path d="M6 8V3h12v5M6 17H3a1 1 0 0 1-1-1v-6q0-2 2-2h16q2 0 2 2v6a1 1 0 0 1-1 1h-3M6 14h12v7H6zM17 11h1"/></symbol>
+  <symbol id="picture" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="3"/><circle cx="16" cy="9" r="2"/><path d="m3 17 6-6 10 10"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M10 4C9 11 8 12 2 13c6 1 7 2 8 9 1-7 2-8 8-9-6-1-7-2-8-9zM19 1v7m-3.5-3.5h7"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></symbol>
+</svg>
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="mast" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="AgentPrint 照片冲印助手首页"><img width="40" height="40" src="assets/mark.svg" alt=""><strong>AgentPrint</strong><span>照片冲印助手</span></a>
+    <button class="menu" type="button" aria-controls="navigation" aria-expanded="false" aria-label="展开导航"><i></i><i></i></button>
+    <nav id="navigation" aria-label="主要导航">
+      <a href="#restore">修复对比</a><a href="#preview">冲印预览</a><a href="#faq">常见问题</a>
+      <button type="button" class="outline" data-about>关于项目</button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="restore" aria-labelledby="title">
+    <div class="wrap hero-body">
+      <div class="intro">
+        <div class="eyebrow"><svg><use href="#spark"/></svg>AI 老照片修复与冲印</div>
+        <h1 id="title">把老照片，<br><span>寄回家<em>。</em><svg viewBox="0 0 270 21" preserveAspectRatio="none" aria-hidden="true"><path d="M0 15Q84-3 182 3q56 2 85 10Q136 3 17 19Z" fill="#d36a42"/><path d="M27 19Q145 6 249 15" stroke="#d36a42" stroke-width="1.3" fill="none"/></svg></span></h1>
+        <p>修补划痕，给黑白照片上色。先看修复效果和冲印总价，再决定要不要印。</p>
+        <div class="actions">
+          <a class="primary" href="assets/agentprint.mp4" data-watch><svg><use href="#play"/></svg>观看演示<span>00:42</span></a>
+          <a class="secondary" href="#preview"><svg><use href="#print"/></svg>体验冲印预览</a>
+        </div>
+      </div>
+      <figure class="work">
+        <div class="print-card">
+          <div class="comparison">
+            <img class="shot" src="assets/west-lake-restored.webp" alt="修复上色后的西湖合影，穿蓝色西服和红色开衫的两人在湖边微笑" width="1080" height="720" fetchpriority="high">
+            <img class="shot original" src="assets/west-lake-original.webp" alt="同一张合影的褪色原片，边角有划痕" width="1080" height="720" fetchpriority="high">
+            <span class="photo-label original-label">修复前</span><span class="photo-label color-label">修复后</span>
+            <div class="divider" aria-hidden="true"><span><svg viewBox="0 0 32 24"><path d="m11 6-6 6 6 6m10-12 6 6-6 6"/></svg></span></div>
+            <input id="reveal" type="range" min="0" max="100" value="50" aria-label="左右滑动对比修复前后" aria-describedby="sample-note">
+          </div>
+          <div class="signature"><span>西湖留影</span><i></i><span lang="en">WEST LAKE</span></div>
+          <img class="postmark" src="assets/postmark.svg" width="257" height="149" alt="">
+        </div>
+        <figcaption id="sample-note"><svg viewBox="0 0 24 24"><path d="M2 12h20M6 8l-4 4 4 4m12-8 4 4-4 4M12 4v16"/></svg>拖动滑块对比<span>AI 生成样片</span></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="preview wrap" id="preview" aria-labelledby="print-title">
+    <div class="pre-title">
+      <h2 id="print-title">先看冲印效果</h2>
+      <p>用西湖合影试印，或选一张自己的照片，在本机预览。</p>
+    </div>
+    <div class="print-grid">
+      <div class="display">
+        <div class="mat">
+          <div class="paper framed" id="paper"><img src="assets/west-lake-restored.webp" width="1080" height="720" alt="冲印预览" id="print-photo" loading="lazy"></div>
+          <div id="dimensions">15.24 × 10.16 厘米</div>
+        </div>
+        <div class="pick-line">
+          <input class="visually-hidden" type="file" id="pick" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp">
+          <label for="pick" class="pick"><svg><use href="#picture"/></svg>选择本机照片</label>
+          <button id="reset" type="button" hidden>恢复样片</button>
+          <small id="private"><svg><use href="#lock"/></svg>照片不会上传</small>
+        </div>
+        <p id="file-message" aria-live="polite" hidden></p>
+      </div>
+      <div class="controls">
+        <div class="kind"><h3>6 寸绒面照片</h3><span>4R</span></div>
+        <fieldset>
+          <legend>画面排版</legend>
+          <div class="choices">
+            <label><input type="radio" name="fit" value="cover"><span><i></i>满版冲印</span></label>
+            <label><input type="radio" name="fit" value="contain" checked><span><i></i>四周留白</span></label>
+          </div>
+        </fieldset>
+        <p class="fit-tip" id="fit-tip" aria-live="polite">保留整张照片，在画面四周留出白边。</p>
+        <div class="row"><span>冲印张数</span><div class="stepper"><button id="minus" type="button" aria-label="减少一张">−</button><input type="number" inputmode="numeric" min="1" max="99" value="3" id="count" aria-label="冲印张数，1 至 99 张"><button id="plus" type="button" aria-label="增加一张">+</button></div></div>
+        <div class="row breakdown"><span>冲印费</span><span id="subtotal">¥1.20 × 3 = ¥3.60</span></div>
+        <div class="row breakdown"><span>快递费</span><span><svg><use href="#pin"/></svg>寄往杭州　¥6.00</span></div>
+        <div class="total row"><span>含运总价</span><output id="total" for="count" aria-live="polite">¥9.60</output></div>
+        <p class="notice">价格仅供演示，当前不接收订单或付款。</p>
+      </div>
+    </div>
+  </section>
+  <section class="questions" id="faq" aria-labelledby="questions-title">
+    <div class="wrap faq-grid">
+      <div><h2 id="questions-title">常见问题</h2><a href="assets/agentprint.mp4" class="plain" data-watch><svg><use href="#play"/></svg>看完整演示 · 42 秒</a></div>
+      <div>
+        <details><summary>可以用自己的照片做什么？</summary><p>选择一张 JPG、PNG 或 WebP 照片，即可在本机查看 6 寸相纸上的构图，切换满版和留白。页面不会把照片发给服务器，也不会改动原文件。关闭页面或点击「恢复样片」即可清除预览。</p></details>
+        <details><summary>老照片修复和上色现在能用吗？</summary><p>首页用 AI 生成的西湖合影演示修复前后的变化，暂未开放个人照片的在线修复。上色结果是对当时颜色的推测，可能与原貌有差异。</p></details>
+        <details><summary>满版和留白怎么选？</summary><p>满版会铺满整张相纸。照片和相纸的长宽比不一样时，画面边缘会被裁去一部分。想保留完整的合影，尤其是人物靠近边缘时，建议选择四周留白。</p></details>
+        <details><summary>可以直接下单吗？</summary><p>目前是产品原型，尚未开放下单、付款和寄送。演示以寄往杭州为例，按每张 1.20 元、每单运费 6 元计算，仅用于说明报价方式。</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap bar"><a href="#top" class="brand"><img width="32" height="32" src="assets/mark.svg" alt=""><strong>AgentPrint</strong></a><span>照片冲印助手 · 产品原型</span><button type="button" data-about>关于项目与隐私</button></div></footer>
+<dialog id="video" aria-labelledby="video-title"><div class="dialog-head"><h2 id="video-title">照片冲印助手 · 原型演示</h2><button type="button" data-close aria-label="关闭演示"><svg><use href="#cross"/></svg></button></div>
+  <video controls playsinline preload="none" poster="assets/poster.webp" width="1920" height="1080" aria-label="42 秒带有操作文字的产品演示，背景音乐，无对白"><source src="assets/agentprint.mp4" type="video/mp4"></video>
+  <div class="video-note"><span>AI 生成样片 · 示例报价</span><a href="assets/agentprint.mp4" download="AgentPrint-Demo.mp4">下载演示视频</a></div>
+</dialog>
+<dialog id="about" aria-labelledby="about-title">
+  <div class="dialog-head"><h2 id="about-title">关于 AgentPrint</h2><button type="button" data-close aria-label="关闭项目说明"><svg><use href="#cross"/></svg></button></div>
+  <h3>照片冲印助手</h3><p>我们希望你只要说一句「帮我修好爸妈的老照片，洗成 6 寸寄回家」，就能先看到修复效果、冲印版式和含运报价，再决定是否冲印。</p>
+  <p>这里展示的是为豆包工作设计的技能原型，尚未在豆包上线。你可以观看模拟对话，或在网页中体验排版和计价。</p>
+  <h3>照片与隐私</h3><p>你选取的照片只用于当前页面的本机预览。页面不上传照片、不收集收件信息，也未接入第三方统计脚本。</p>
+</dialog>
+</body></html>
